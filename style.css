@@ -1,11 +1,11 @@
 :root {
-  --ivory: #F5F1E6;
-  --paper: #FBF8F1;
-  --green: #1F3B2D;
-  --text: #1E1E1B;
-  --muted: #4E4A40;
-  --brass: #A8874A;
-  --line: #DDD5C3;
+  --ivory: #F3F1EC;
+  --paper: #FFFFFF;
+  --green: #5B1F2A;
+  --text: #1F1D1B;
+  --muted: #55504A;
+  --brass: #B08D57;
+  --line: #E2DDD3;
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; }
